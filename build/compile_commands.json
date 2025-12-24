@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -I\"C:/Users/larai/Desktop/MEMORY MATCHING GAME/src\" -std=gnu++17 -o CMakeFiles\\memory_match.dir\\src\\main.cpp.obj -c \"C:\\Users\\larai\\Desktop\\MEMORY MATCHING GAME\\src\\main.cpp\"",
+  "file": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/src/main.cpp",
+  "output": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build/CMakeFiles/memory_match.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -I\"C:/Users/larai/Desktop/MEMORY MATCHING GAME/src\" -std=gnu++17 -o CMakeFiles\\memory_match.dir\\src\\Button.cpp.obj -c \"C:\\Users\\larai\\Desktop\\MEMORY MATCHING GAME\\src\\Button.cpp\"",
+  "file": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/src/Button.cpp",
+  "output": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build/CMakeFiles/memory_match.dir/src/Button.cpp.obj"
+},
+{
+  "directory": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -I\"C:/Users/larai/Desktop/MEMORY MATCHING GAME/src\" -std=gnu++17 -o CMakeFiles\\memory_match.dir\\src\\Game.cpp.obj -c \"C:\\Users\\larai\\Desktop\\MEMORY MATCHING GAME\\src\\Game.cpp\"",
+  "file": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/src/Game.cpp",
+  "output": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build/CMakeFiles/memory_match.dir/src/Game.cpp.obj"
+},
+{
+  "directory": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -I\"C:/Users/larai/Desktop/MEMORY MATCHING GAME/src\" -std=gnu++17 -o CMakeFiles\\memory_match.dir\\src\\Scoreboard.cpp.obj -c \"C:\\Users\\larai\\Desktop\\MEMORY MATCHING GAME\\src\\Scoreboard.cpp\"",
+  "file": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/src/Scoreboard.cpp",
+  "output": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build/CMakeFiles/memory_match.dir/src/Scoreboard.cpp.obj"
+},
+{
+  "directory": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -I\"C:/Users/larai/Desktop/MEMORY MATCHING GAME/src\" -std=gnu++17 -o CMakeFiles\\memory_match.dir\\src\\AudioPack.cpp.obj -c \"C:\\Users\\larai\\Desktop\\MEMORY MATCHING GAME\\src\\AudioPack.cpp\"",
+  "file": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/src/AudioPack.cpp",
+  "output": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build/CMakeFiles/memory_match.dir/src/AudioPack.cpp.obj"
+},
+{
+  "directory": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -I\"C:/Users/larai/Desktop/MEMORY MATCHING GAME/src\" -std=gnu++17 -o CMakeFiles\\memory_match.dir\\src\\UI.cpp.obj -c \"C:\\Users\\larai\\Desktop\\MEMORY MATCHING GAME\\src\\UI.cpp\"",
+  "file": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/src/UI.cpp",
+  "output": "C:/Users/larai/Desktop/MEMORY MATCHING GAME/build/CMakeFiles/memory_match.dir/src/UI.cpp.obj"
+}
+]

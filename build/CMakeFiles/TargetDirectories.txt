@@ -1,0 +1,3 @@
+C:/Users/larai/Desktop/MEMORY MATCHING GAME/build/CMakeFiles/memory_match.dir
+C:/Users/larai/Desktop/MEMORY MATCHING GAME/build/CMakeFiles/edit_cache.dir
+C:/Users/larai/Desktop/MEMORY MATCHING GAME/build/CMakeFiles/rebuild_cache.dir
